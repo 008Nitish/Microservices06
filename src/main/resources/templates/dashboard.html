@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>School Dashboard</title>
+</head>
+
+<body>
+
+    <h2>School Dashboard</h2>
+
+    <a href="/">Home</a>
+    <a href="/about">About</a>
+    <a href="/contact">Contact</a>
+    <a href="/student">Student</a>
+
+    <hr>
+
+    <h3 th:text="${title}"></h3>
+
+    <p th:if="${message}" th:text="${message}"></p>
+
+    <div th:if="${name}">
+        <p><b>Name:</b> <span th:text="${name}"></span></p>
+        <p><b>Course:</b> <span th:text="${course}"></span></p>
+        <p><b>Semester:</b> <span th:text="${semester}"></span></p>
+        <p><b>College:</b> <span th:text="${college}"></span></p>
+    </div>
+
+</body>
+
+</html>
